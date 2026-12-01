@@ -13,23 +13,23 @@
     },
     "dependencies": {
         "@fastify/cookie": "^11.1.5",
-        "@fastify/websocket": "^11.3.4",
+        "@fastify/websocket": "^11.3.7",
         "@hexo-arena/contract": "workspace:*",
         "@hexo-arena/rules": "workspace:*",
-        "better-sqlite3": "^13.0.3",
+        "better-sqlite3": "^13.2.0",
         "drizzle-orm": "^0.45.4",
-        "fastify": "^5.12.7",
+        "fastify": "^5.12.8",
         "zod": "^4.6.7"
     },
     "devDependencies": {
         "@types/better-sqlite3": "^9.6.0",
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "@types/ws": "^8.18.2",
         "drizzle-kit": "0.31.11",
         "tsx": "^4.23.15",
         "typescript": "~6.0.3",
-        "vite": "^8.3.5",
-        "vitest": "^5.0.5",
-        "ws": "^8.22.0"
+        "vite": "^8.4.0",
+        "vitest": "^5.1.2",
+        "ws": "^8.23.1"
     }
 }
